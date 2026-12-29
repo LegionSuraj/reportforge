@@ -1,0 +1,4 @@
+title,cvss_vector,cwe,asset,description,remediation
+SQL injection in login form,CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H,CWE-89,demo.example.com/login,User input is placed directly into a SQL query.,Use parameterized queries.
+Reflected XSS in search,CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N,CWE-79,demo.example.com/search,The search term is returned without encoding.,Encode output for its context.
+Session cookie without Secure flag,CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N,CWE-614,demo.example.com,The session cookie can be sent over plain HTTP.,Set the Secure flag on session cookies.
