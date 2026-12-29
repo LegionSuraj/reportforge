@@ -31,3 +31,7 @@ All sample data is fictional. Do not commit real client findings.
 
 ## License
 MIT
+
+## Sample output
+
+![Sample report](screenshot.png)
